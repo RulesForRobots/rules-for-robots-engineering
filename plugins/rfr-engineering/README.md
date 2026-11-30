@@ -2,7 +2,7 @@
 
 Software for any Rules for Robots project that builds it: the software stages and their templates (brief, stories, design, user documentation, spec, tests, implementation, tutorial, validation), the testing rules with their evals, the test-edit guard and test-change review, the code, security, and architecture reviewers, and lasting tutorials. Requires `rfr-core`.
 
-**Status:** empty. It exists so that CI and the release workflow have a plugin to run on. Step 4 of the [rebuild plan](https://github.com/lifelike-and-believable/rules-for-robots/blob/main/docs/rebuild-plan.md) fills it, carrying over from `plugins/core`, `plugins/process`, and `checks/` in the archived repository.
+**Status:** empty. It exists so that CI and the release workflow have a plugin to run on. Step 4 of the [roadmap](../../ROADMAP.md) fills it.
 
 ## Install
 
